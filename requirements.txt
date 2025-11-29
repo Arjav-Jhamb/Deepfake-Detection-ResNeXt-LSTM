@@ -1,0 +1,9 @@
+cat > requirements.txt << 'EOF'
+torch
+torchvision
+torchaudio
+opencv-python
+matplotlib
+streamlit
+tqdm
+EOF
